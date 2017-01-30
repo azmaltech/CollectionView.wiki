@@ -1,12 +1,3 @@
-// CustomCollectionViewController
-
-//
-//  ViewController.swift
-//  UICollectionViewWithCode
-//
-//  Created by Nazmul Hasan on 1/30/17.
-//  Copyright © 2017 Nazmul Hasan. All rights reserved.
-//
 
 import UIKit
 
@@ -24,9 +15,9 @@ class CustomCollectionViewController: UICollectionViewController, UICollectionVi
   
     }
   override func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
-    let customCell = collectionView.dequeueReusableCell(withReuseIdentifier: customCellIdentifier, for: indexPath) as! CustomCell
-    customCell.nameLabel.text = names[indexPath.item]
-    return customCell
+    let myCustomCell = collectionView.dequeueReusableCell(withReuseIdentifier: customCellIdentifier, for: indexPath) as! CustomCell
+    myCustomCell.nameLabel.text = names[indexPath.item]
+    return myCustomCell
   }
   let names = ["Mark Zuckerberg", "Bill Gates", "Steve Jobs"]
   override func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
