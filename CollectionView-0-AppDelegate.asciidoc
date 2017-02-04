@@ -1,12 +1,3 @@
-// CollectionView programmatically without storyboards
-
-//
-//  AppDelegate.swift
-//  UICollectionViewWithCode
-//
-//  Created by Nazmul Hasan on 1/30/17.
-//  Copyright © 2017 Nazmul Hasan. All rights reserved.
-//
 
 import UIKit
 
